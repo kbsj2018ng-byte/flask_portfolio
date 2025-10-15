@@ -1,0 +1,52 @@
+body {
+  font-family: 'Pretendard', sans-serif;
+  background: #f9fafb;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: white;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav a {
+  margin: 0 1rem;
+  color: #0070f3;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.profile {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+section {
+  margin: 2rem auto;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: 4rem;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.gallery img {
+  width: 45%;
+  margin: 1%;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}

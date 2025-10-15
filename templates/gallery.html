@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>갤러리 - 정대기</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <nav><a href="/">← 홈으로</a></nav>
+  </header>
+
+  <main>
+    <h2>사진 & 디자인</h2>
+    <div class="gallery">
+      <img src="{{ url_for('static', filename='project1.jpg') }}" alt="Project1">
+      <img src="{{ url_for('static', filename='profile.jpg') }}" alt="Profile">
+    </div>
+  </main>
+</body>
+</html>
